@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102b22">
+<title>CUAN HUB — Belanja Hemat, Pilihan Tepat</title>
+<style>
+:root{--green:#14532d;--green2:#16a34a;--mint:#dcfce7;--ink:#17231d;--muted:#65736b;--bg:#f5f8f5;--line:#e4ebe5;--orange:#ee4d2d}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+a{color:inherit}.wrap{max-width:980px;margin:auto;padding:0 16px}
+header{background:linear-gradient(135deg,#102b22,#14532d 70%,#166534);color:#fff;padding:22px 0 30px}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:12px}.brand{font-weight:950;letter-spacing:1.8px;color:#bbf7d0;font-size:17px}
+.pill{font-size:11px;border:1px solid #ffffff55;border-radius:99px;padding:5px 10px;color:#dcfce7}
+.hero{padding:34px 0 10px;max-width:700px}.eyebrow{color:#bbf7d0;font-weight:800;font-size:12px;letter-spacing:1.5px;text-transform:uppercase}
+h1{font-size:clamp(30px,7vw,48px);line-height:1.06;margin:10px 0 12px;letter-spacing:-1.4px}
+.hero p{color:#e0eee4;max-width:570px;margin:0 0 19px}
+.cta{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;background:#facc15;color:#24321f;font-weight:900;padding:12px 18px;border-radius:12px;box-shadow:0 5px 0 #b88e0c}
+main{padding:24px 0 44px}.intro{display:grid;grid-template-columns:1.3fr .7fr;gap:12px;margin-bottom:22px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:17px;box-shadow:0 5px 18px #142b1a08}
+.panel strong{display:block;font-size:16px}.panel p{margin:5px 0 0;color:var(--muted);font-size:13px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.stat{background:#f0fdf4;border-radius:13px;padding:12px;text-align:center}.stat b{display:block;color:var(--green);font-size:18px}.stat span{font-size:11px;color:var(--muted)}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:10px;margin:26px 0 13px}.section-head h2{font-size:21px;margin:0}.section-head p{font-size:12px;color:var(--muted);margin:0}
+.toolbar{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:13px}.search{flex:1;min-width:180px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;font:inherit;background:#fff}
+.filters{display:flex;gap:7px;flex-wrap:wrap}.filter{border:1px solid var(--line);background:#fff;color:var(--ink);padding:9px 12px;border-radius:99px;font-weight:700;font-size:12px}.filter.active{background:var(--green);border-color:var(--green);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card{background:#fff;border:1px solid var(--line);border-radius:17px;padding:14px;box-shadow:0 5px 18px #142b1a08;min-width:0}
+.thumb{height:105px;border-radius:12px;background:linear-gradient(135deg,#dcfce7,#f0fdf4);display:grid;place-items:center;font-size:38px}
+.tag{font-size:10px;letter-spacing:1px;font-weight:850;color:var(--green2);margin-top:12px}.card h3{font-size:16px;line-height:1.25;margin:5px 0}.desc{font-size:12px;color:var(--muted);min-height:38px}
+.actions{display:flex;gap:7px;margin-top:12px}.btn{border:0;border-radius:10px;padding:10px 9px;font:800 12px system-ui;text-align:center;text-decoration:none;flex:1;cursor:pointer}.buy{background:var(--orange);color:white}.share{background:#eef2f0;color:#34433a}
+.local-count{font-size:11px;color:var(--muted);margin-top:9px}
+.info{margin-top:20px;background:#fff7e8;border:1px solid #f5dfb4;border-radius:15px;padding:14px;font-size:12px;color:#6d5427}
+.digital{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.coming{border:1px dashed #b8c9bb;background:#f9fcf9;border-radius:14px;padding:14px}.coming b{display:block}.coming span{font-size:12px;color:var(--muted)}
+.admin{margin-top:22px}.admin summary{font-weight:850;cursor:pointer}.admin p{font-size:12px;color:var(--muted)}.admin strong{display:block;margin:10px 0}.reset{border:1px solid var(--line);background:#fff;padding:9px 12px;border-radius:9px;font-weight:700}
+footer{background:#102b22;color:#d1e7d8;text-align:center;padding:22px 16px;font-size:12px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.intro{grid-template-columns:1.4fr .6fr}}
+@media(max-width:430px){.intro{grid-template-columns:1fr}.stats{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card{padding:10px}.thumb{height:88px}.actions{flex-direction:column}.section-head{align-items:start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="nav"><div class="brand">🛍️ CUAN HUB</div><span class="pill">REKOMENDASI HARIAN</span></div>
+  <div class="hero">
+    <div class="eyebrow">Belanja Hemat, Pilihan Tepat</div>
+    <h1>Temukan kebutuhan rumah & harian dengan lebih praktis.</h1>
+    <p>Kumpulan tautan pilihan dan promo. Lihat detail, harga, ulasan, serta ketersediaan langsung di Shopee sebelum membeli.</p>
+    <a class="cta" href="#katalog">JELAJAHI KATALOG ↓</a>
+  </div>
+</div></header>
+<main class="wrap">
+  <section class="intro">
+    <div class="panel"><strong>Selamat datang di CUAN HUB!</strong><p>Rekomendasi produk kebutuhan sehari-hari dalam satu halaman. Simpan atau bagikan produk yang menurutmu bermanfaat.</p></div>
+    <div class="stats">
+      <div class="stat"><b>5</b><span>Link awal</span></div>
+      <div class="stat"><b>0</b><span>Stok sendiri</span></div>
+      <div class="stat"><b>24/7</b><span>Katalog online*</span></div>
+    </div>
+  </section>
+  <section id="katalog">
+    <div class="section-head"><h2>Katalog affiliate</h2><p>Nama produk menunggu verifikasi</p></div>
+    <div class="toolbar">
+      <input id="search" class="search" type="search" placeholder="Cari nama produk..." aria-label="Cari produk">
+      <div class="filters">
+        <button class="filter active" data-filter="semua">Semua</button>
+        <button class="filter" data-filter="rumah">Rumah & harian</button>
+      </div>
+    </div>
+    <section id="products" class="grid" aria-live="polite"></section>
+  </section>
+  <section>
+    <div class="section-head"><h2>Produk digital & jasa</h2><p>Segera hadir bertahap</p></div>
+    <div class="digital">
+      <div class="coming"><b>📊 Template laporan toko</b><span>Template penjualan, stok, dan rekap sederhana.</span></div>
+      <div class="coming"><b>📱 Jasa aplikasi UMKM</b><span>Absensi, pencatatan, dan laporan sederhana.</span></div>
+    </div>
+  </section>
+  <div class="info"><b>Transparansi affiliate:</b> Sebagian tautan di halaman ini merupakan tautan affiliate. CUAN HUB dapat menerima komisi jika pembelian memenuhi ketentuan program, tanpa biaya tambahan yang dibebankan oleh CUAN HUB kepada pembeli. Harga, promo, stok, dan pengiriman mengikuti informasi di Shopee. *Ketersediaan halaman bergantung pada layanan hosting.</div>
+  <details class="panel admin">
+    <summary>Ringkasan klik (perangkat ini)</summary>
+    <p>Hitungan ini hanya tersimpan di browser/perangkat yang sedang digunakan. Angka bukan jumlah pesanan, pembelian, atau komisi dan tidak tersinkron antar-pengunjung.</p>
+    <strong id="total">Total klik lokal: 0</strong>
+    <button class="reset" id="reset" type="button">Reset hitungan lokal</button>
+  </details>
+</main>
+<footer>CUAN HUB · Belanja Hemat, Pilihan Tepat<br>Periksa detail produk langsung di halaman penjual sebelum membeli.</footer>
+<script>
+const items = [
+ {id:1,name:"Produk 1",url:"https://s.shopee.co.id/9AQt5VHP0e",desc:"Tautan promo Shopee yang sebelumnya kamu kirim.",emoji:"🎁"},
+ {id:2,name:"Produk 2",url:"https://s.shopee.co.id/8fUcUeuBgk?share_channel_code=1",desc:"Tautan Shopee affiliate yang kamu kirim.",emoji:"🧺"},
+ {id:3,name:"Produk 3",url:"https://s.shopee.co.id/7Afoi1aWw8",desc:"Tautan Shopee affiliate yang kamu kirim.",emoji:"🏠"},
+ {id:4,name:"Produk 4",url:"https://s.shopee.co.id/2LaYxAjOLz",desc:"Tautan Shopee affiliate yang kamu kirim.",emoji:"🧽"},
+ {id:5,name:"Produk 5",url:"https://s.shopee.co.id/2LaYxDvW5k",desc:"Tautan Shopee affiliate yang kamu kirim.",emoji:"🛒"}
+];
+const key="cuanhub_clicks_v2";
+function getCounts(){try{return JSON.parse(localStorage.getItem(key)||"{}")}catch(e){return {}}}
+function render(filter=""){
+ const counts=getCounts(),root=document.getElementById("products");root.innerHTML="";
+ items.filter(x=>(x.name+" "+x.desc).toLowerCase().includes(filter.toLowerCase())).forEach(x=>{
+  const card=document.createElement("article");card.className="card";
+  const thumb=document.createElement("div");thumb.className="thumb";thumb.textContent=x.emoji;
+  const tag=document.createElement("div");tag.className="tag";tag.textContent="PILIHAN CUAN • "+String(x.id).padStart(2,"0");
+  const h=document.createElement("h3");h.textContent=x.name;
+  const d=document.createElement("div");d.className="desc";d.textContent=x.desc;
+  const actions=document.createElement("div");actions.className="actions";
+  const buy=document.createElement("a");buy.className="btn buy";buy.textContent="CEK DI SHOPEE";buy.href=x.url;buy.target="_blank";buy.rel="noopener noreferrer sponsored";
+  buy.addEventListener("click",()=>{const c=getCounts();c[x.id]=(c[x.id]||0)+1;localStorage.setItem(key,JSON.stringify(c));setTimeout(()=>render(document.getElementById("search").value),100)});
+  const share=document.createElement("button");share.className="btn share";share.textContent="BAGIKAN";
+  share.addEventListener("click",()=>{const msg=encodeURIComponent("Cek rekomendasi "+x.name+" dari CUAN HUB: "+x.url);window.open("https://wa.me/?text="+msg,"_blank","noopener")});
+  const count=document.createElement("div");count.className="local-count";count.textContent="Klik lokal: "+(counts[x.id]||0);
+  actions.append(buy,share);card.append(thumb,tag,h,d,actions,count);root.append(card);
+ });
+ const total=Object.values(counts).reduce((a,b)=>a+(Number(b)||0),0);
+ document.getElementById("total").textContent="Total klik lokal: "+total;
+}
+document.getElementById("search").addEventListener("input",e=>render(e.target.value));
+document.querySelectorAll(".filter").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".filter").forEach(x=>x.classList.remove("active"));b.classList.add("active");document.getElementById("search").value="";render(b.dataset.filter==="semua"?"":"rumah")}));
+document.getElementById("reset").addEventListener("click",()=>{if(confirm("Reset hitungan klik di perangkat ini?")){localStorage.removeItem(key);render(document.getElementById("search").value)}});
+render();
+</script>
+</body>
+</html>
